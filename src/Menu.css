@@ -1,0 +1,42 @@
+.menu-nav
+{   
+    width: 240px;
+    height: 100vh;
+    background-color: #0550cae3;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    left:0;
+    position: fixed;
+
+}
+a
+{
+    text-decoration: none;
+    color: white;
+}
+
+a:link {
+  color: white;
+}
+
+/* 2. Visited link */
+a:visited {
+  color: #f2f5ea;
+}
+
+/* 3. Keyboard focus (for accessibility) */
+a:focus {
+  color: white;
+}
+
+/* 4. Mouse over link */
+a:hover {
+ color: white;
+}
+
+/* 5. Selected / actively clicked link */
+a:active {
+  color: #FF0000;
+}
