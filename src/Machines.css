@@ -1,0 +1,40 @@
+.machines
+{
+    
+    font-size: 20px;
+    align-items: center;
+    position: fixed;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    flex-direction: row;
+    display: flex;
+   
+}
+.divheader
+{
+    
+    padding: 10px 0;  
+    top:0px;
+   
+    right:50%;
+    
+    
+
+   
+}
+
+.imgcss
+{
+    width: 200px;
+    height: 200px;
+  
+}
+.buttoncart
+{
+   
+    border-radius: 5px;
+    border: none;
+   
+   
+}

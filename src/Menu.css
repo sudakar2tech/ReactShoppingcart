@@ -11,6 +11,13 @@
     position: fixed;
 
 }
+.rightnav
+{
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  padding: 14px 20px;
+}
 a
 {
     text-decoration: none;
@@ -40,3 +47,4 @@ a:hover {
 a:active {
   color: #FF0000;
 }
+
